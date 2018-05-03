@@ -1,1 +1,1 @@
-Welcome to the dnd_social wiki!
+Welcome to the DnD Socual wiki!
