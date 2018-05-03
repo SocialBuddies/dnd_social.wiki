@@ -1,6 +1,6 @@
 #  Purpose
 
-DnD Social (name is temporary) is a platform for groups that play ‘Pen and Paper’ RPGs with a focus on Dungeons and Dragons. Other similar games can make use of the platform like: Pathfinder, GURPS, Dungeon World etc.
+DnD Social is a platform for groups that play ‘Pen and Paper’ RPGs with a focus on Dungeons and Dragons. Other similar games can make use of the platform like: Pathfinder, GURPS, Dungeon World etc.
 
 The platform makes it easy and friendly for ‘Game Masters’ to prepare cumbersome parts of preparation. With a few clicks a ‘NPC’ can be generated, edited and saved to your account. This does not stop at single NPCs but the goal is to generate from single npcs to complete villages in one click. This includes a town map, possible region map. Some short descriptions, taverns, markets etc.
 
